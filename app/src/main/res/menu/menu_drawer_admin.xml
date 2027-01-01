@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_admin_dashboard" android:icon="@drawable/ic_nav_chart" android:title="Dashboard Admin" />
+        <item android:id="@+id/nav_admin_setoran" android:icon="@drawable/ic_nav_receipt" android:title="Semua Setoran" />
+        <item android:id="@+id/nav_admin_pengguna" android:icon="@drawable/ic_nav_group" android:title="Pengguna" />
+        <item android:id="@+id/nav_sdgs" android:icon="@drawable/ic_nav_globe" android:title="SDGs &amp; Pengolahan" />
+        <item android:id="@+id/nav_profil" android:icon="@drawable/ic_nav_person" android:title="Profil" />
+    </group>
+    <group android:checkableBehavior="none">
+        <item android:id="@+id/nav_logout" android:icon="@drawable/ic_nav_logout" android:title="Keluar" />
+    </group>
+</menu>

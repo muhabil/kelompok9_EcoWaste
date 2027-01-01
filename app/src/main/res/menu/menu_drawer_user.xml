@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_beranda" android:icon="@drawable/ic_nav_home" android:title="Beranda" />
+        <item android:id="@+id/nav_riwayat" android:icon="@drawable/ic_nav_list" android:title="Riwayat Sampah" />
+        <item android:id="@+id/nav_statistik" android:icon="@drawable/ic_nav_chart" android:title="Statistik Saya" />
+        <item android:id="@+id/nav_edukasi" android:icon="@drawable/ic_nav_book" android:title="Edukasi &amp; Info Poin" />
+        <item android:id="@+id/nav_profil" android:icon="@drawable/ic_nav_person" android:title="Profil" />
+    </group>
+    <group android:checkableBehavior="none">
+        <item android:id="@+id/nav_tambah" android:icon="@drawable/ic_nav_add" android:title="Tambah Sampah" />
+        <item android:id="@+id/nav_logout" android:icon="@drawable/ic_nav_logout" android:title="Keluar" />
+    </group>
+</menu>

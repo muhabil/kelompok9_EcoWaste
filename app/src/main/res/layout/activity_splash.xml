@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <!-- Logo EcoWaste (animasi scale + alpha dari SplashActivity) -->
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:contentDescription="Logo EcoWaste"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ecowaste_logo" />
+
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Edukasi &amp; Pemilahan Sampah Lingkungan"
+        android:textColor="@color/eco_green"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <ProgressBar
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_marginTop="40dp"
+        android:indeterminateTint="@color/eco_green" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Memuat aplikasi..."
+        android:textColor="@color/eco_green"
+        android:textSize="13sp" />
+
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Palet EcoWaste (mengikuti logo & desain presentasi) -->
+    <color name="eco_green">#2E7D32</color>
+    <color name="eco_green_dark">#1B5E20</color>
+    <color name="eco_leaf">#66BB3A</color>
+    <color name="eco_green_light">#E8F5E9</color>
+    <color name="eco_green_mid">#C8E6C9</color>
+    <color name="eco_gold">#F5B700</color>
+    <color name="eco_gold_light">#FFF4CC</color>
+    <color name="eco_gold_dark">#9A6B00</color>
+    <color name="eco_bg">#F6FBF6</color>
+    <color name="eco_text">#1B2B1F</color>
+    <color name="eco_text_soft">#5F7A66</color>
+    <color name="eco_stroke">#DCE8DF</color>
+    <color name="eco_danger">#D32F2F</color>
+</resources>

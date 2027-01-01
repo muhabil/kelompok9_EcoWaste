@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">EcoWaste</string>
+    <string name="buka_menu">Buka menu</string>
+    <string name="tutup_menu">Tutup menu</string>
+</resources>
